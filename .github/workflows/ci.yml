@@ -20,6 +20,9 @@ jobs:
       - name: Check inline JavaScript syntax
         run: node .github/scripts/check-inline-js.js
 
+      - name: Check element ids referenced by the script are declared
+        run: node .github/scripts/check-element-ids.js
+
       - name: Verify README-referenced local files exist
         run: |
           missing=0
